@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iNaturalist API Practice</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>iNaturalist Place Search</h1>
+
+    <form id="place-form">
+      <label for="place-input">Search for a place</label>
+      <input id="place-input" type="text" placeholder="Search" required />
+      <button type="submit">Search</button>
+    </form>
+
+    <section>
+      <h2>Places</h2>
+      <div id="places" class="places"></div>
+    </section>
+
+    <section>
+      <h2>Identifications</h2>
+      <div id="results" class="grid"></div>
+    </section>
+  </main>
+</body>
+</html>
